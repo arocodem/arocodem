@@ -56,5 +56,3 @@ What a hardcoded JWT signing key lets an attacker do. Python.
 - **Languages:** Spanish, English
 
 ---
-
-<sub>Security content is for education and authorized testing only.</sub>
